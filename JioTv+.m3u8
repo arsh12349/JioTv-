@@ -4437,16 +4437,6 @@ https://allinonereborn2.online/jiotv-m3u/jtv1.mpd?id=2352
 #EXTVLCOPT:http-user-agent=@allinone_reborn
 https://allinonereborn2.online/jiotv-m3u/jtv1.mpd?id=3048
 
-#
-# ======= CATEGORY: MALYALAM =======
-#
-#EXTINF:-1 tvg-id="3423" group-title="Malyalam" tvg-logo="https://jiotvimages.cdn.jio.com/dare_images/images/SonyYAYMal.png",SONY YAY Malayalam
-#KODIPROP:inputstream.adaptive.license_type=clearkey
-#KODIPROP:inputstream.adaptive.license_key=https://allinonereborn2.online/jtv-fetch/keyid.php?id=3423
-#EXTVLCOPT:http-user-agent=@allinone_reborn
-https://allinonereborn2.online/jiotv-m3u/jtv1.mpd?id=3423
-
-
 
 
 
